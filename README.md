@@ -103,9 +103,3 @@ Output tổng hợp.
 - Check trùng theo `Raw_Content` trong `Extension Data`
 - Append vào `Extension Data` (Status=`Waiting`)
 
-**Test webhook**
-> Thay `<your-n8n-domain>` bằng domain n8n của bạn.
-```bash
-curl -X POST 'https://<your-n8n-domain>/webhook/dea8d22a-1cc9-474f-b4ac-c2bfa1523b56' \
-  -H 'Content-Type: application/json' \
-  -d '{"test":"Nội dung cần nhập..."}'
