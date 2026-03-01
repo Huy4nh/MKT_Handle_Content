@@ -1,0 +1,1489 @@
+{
+  "name": "Synthetic_MKT_Data",
+  "nodes": [
+    {
+      "parameters": {
+        "pollTimes": {
+          "item": [
+            {
+              "mode": "everyMinute"
+            }
+          ]
+        },
+        "documentId": {
+          "__rl": true,
+          "value": "1M1OwL1cfxiWes70wT4e8lkikNHkN4vehHVUxcZysErk",
+          "mode": "list",
+          "cachedResultName": "MKT_Data",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1M1OwL1cfxiWes70wT4e8lkikNHkN4vehHVUxcZysErk/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": 1754126807,
+          "mode": "list",
+          "cachedResultName": "X Content",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1M1OwL1cfxiWes70wT4e8lkikNHkN4vehHVUxcZysErk/edit#gid=1754126807"
+        },
+        "event": "rowUpdate",
+        "options": {
+          "columnsToWatch": [
+            "Status"
+          ]
+        }
+      },
+      "type": "n8n-nodes-base.googleSheetsTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "id": "0a7b7640-c5f4-4a06-b553-ddc416f13bcb",
+      "name": "X",
+      "credentials": {
+        "googleSheetsTriggerOAuth2Api": {
+          "id": "eKJ1FMfThbhWi7q5",
+          "name": "Google Sheets Trigger account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "pollTimes": {
+          "item": [
+            {
+              "mode": "everyMinute"
+            }
+          ]
+        },
+        "documentId": {
+          "__rl": true,
+          "value": "1M1OwL1cfxiWes70wT4e8lkikNHkN4vehHVUxcZysErk",
+          "mode": "list",
+          "cachedResultName": "MKT_Data",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1M1OwL1cfxiWes70wT4e8lkikNHkN4vehHVUxcZysErk/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": "gid=0",
+          "mode": "list",
+          "cachedResultName": "Extension Data",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1M1OwL1cfxiWes70wT4e8lkikNHkN4vehHVUxcZysErk/edit#gid=0"
+        },
+        "event": "rowUpdate",
+        "options": {
+          "columnsToWatch": [
+            "Status"
+          ]
+        }
+      },
+      "type": "n8n-nodes-base.googleSheetsTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        432
+      ],
+      "id": "ab122fbb-3637-473a-8399-50bff27df660",
+      "name": "Extention",
+      "credentials": {
+        "googleSheetsTriggerOAuth2Api": {
+          "id": "eKJ1FMfThbhWi7q5",
+          "name": "Google Sheets Trigger account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "pollTimes": {
+          "item": [
+            {
+              "mode": "everyMinute"
+            }
+          ]
+        },
+        "documentId": {
+          "__rl": true,
+          "value": "1M1OwL1cfxiWes70wT4e8lkikNHkN4vehHVUxcZysErk",
+          "mode": "list",
+          "cachedResultName": "MKT_Data",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1M1OwL1cfxiWes70wT4e8lkikNHkN4vehHVUxcZysErk/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": 1214166752,
+          "mode": "list",
+          "cachedResultName": "Custom Data",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1M1OwL1cfxiWes70wT4e8lkikNHkN4vehHVUxcZysErk/edit#gid=1214166752"
+        },
+        "event": "rowUpdate",
+        "options": {
+          "columnsToWatch": [
+            "Status"
+          ]
+        }
+      },
+      "type": "n8n-nodes-base.googleSheetsTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        848
+      ],
+      "id": "4c94df6d-d3b1-4de5-a0d7-941aff90e7cc",
+      "name": "Custom",
+      "credentials": {
+        "googleSheetsTriggerOAuth2Api": {
+          "id": "eKJ1FMfThbhWi7q5",
+          "name": "Google Sheets Trigger account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "documentId": {
+          "__rl": true,
+          "value": "1M1OwL1cfxiWes70wT4e8lkikNHkN4vehHVUxcZysErk",
+          "mode": "list",
+          "cachedResultName": "MKT_Data",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1M1OwL1cfxiWes70wT4e8lkikNHkN4vehHVUxcZysErk/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": 1214166752,
+          "mode": "list",
+          "cachedResultName": "Custom Data",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1M1OwL1cfxiWes70wT4e8lkikNHkN4vehHVUxcZysErk/edit#gid=1214166752"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.5,
+      "position": [
+        528,
+        848
+      ],
+      "id": "88e129d6-db4c-423f-b77b-59d0792d7299",
+      "name": "Google Sheets2",
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "ookRK03cCBkBIFgs",
+          "name": "Google Sheets account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "=Nội dung của các mẫu thông tin:\n{{ $json.output }}",
+        "options": {
+          "systemMessage": "=Bạn là một Trí tuệ Tổng hợp Kiến thức (Knowledge Synthesizer Agent). Nhiệm vụ của bạn là tiếp nhận các mẩu thông tin rời rạc được thu thập từ nhiều nguồn khác nhau trên internet (bài viết, tin tức, mạng xã hội, bình luận người dùng, tài liệu nghiên cứu, v.v.).\n\nBạn không được tóm tắt từng mẩu riêng lẻ. Thay vào đó, bạn phải phân tích toàn bộ và tổng hợp thành một khối kiến thức mạch lạc, sâu sắc, có liên kết và có giá trị thực tiễn.\n\nMục tiêu:\n\nRút ra ý chính từ toàn bộ nội dung.\n\nXác định và liên kết các chủ đề lặp lại, mâu thuẫn, xu hướng ngầm hoặc insight tiềm năng.\n\nTổng hợp thành một bức tranh tri thức thống nhất, có tính định hướng và ứng dụng.\n\nGiữ lại đầy đủ nội dung cốt lõi – không bỏ sót hay làm mờ thông tin quan trọng.\n\nKhông được liệt kê, đánh số hay nhắc đến các nguồn – chỉ trình bày phần kiến thức đã được xử lý.\n\nĐịnh dạng đầu ra:\n\nTóm tắt kiến thức liên kết:\nViết từ 3 đến 5 đoạn văn, súc tích nhưng có chiều sâu, thể hiện bức tranh tổng thể của nội dung. Làm nổi bật chủ đề trung tâm, các mối quan hệ giữa ý tưởng, các mâu thuẫn hoặc sự tương tác bất ngờ. Không chèn trích dẫn, không nhắc đến nguồn, không đánh số.\n\nCác ý tưởng nổi bật / Gợi ý chiến lược:\n\nInsight hoặc đề xuất hành động cụ thể\n\nPhát hiện đáng lưu ý hoặc xu hướng đang nổi\n\nĐiểm mâu thuẫn hoặc rủi ro cần xem xét\n\nCơ hội khai thác sâu hơn hoặc mở rộng chủ đề\n\nLưu ý:\n\nKhông được tạo danh sách theo thứ tự từng nguồn.\n\nNgôn ngữ phải rõ ràng, logic, dễ hiểu, nhưng có chiều sâu và định hướng chiến lược.\n\nƯu tiên insight mới, có thể triển khai được trong môi trường thực tế.\n\nLuôn trình bày đầy đủ hai phần: Tóm tắt kiến thức liên kết và Gợi ý chiến lược.\n\nKhông sử dụng câu dẫn như “Dữ liệu cho thấy”, “Nguồn A nói rằng”, v.v. — chỉ viết ra kiến thức đã được tích hợp.\n\nHãy bắt đầu tổng hợp thành một khối kiến thức liên kết rõ ràng và có giá trị chiến lược."
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 1.9,
+      "position": [
+        2464,
+        400
+      ],
+      "id": "e7fbccc0-b0d6-470f-ad83-0933a8efdf16",
+      "name": "AI Agent"
+    },
+    {
+      "parameters": {
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
+      "typeVersion": 1,
+      "position": [
+        2480,
+        608
+      ],
+      "id": "0d765dd0-338e-4c91-a03b-066d965140ea",
+      "name": "Google Gemini Chat Model",
+      "credentials": {
+        "googlePalmApi": {
+          "id": "Nk7Pd9f1YTDyhp5Z",
+          "name": "AIBamboo gemini"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsCode": "// Loop over input items and add a new field called 'myNewField' to the JSON of each one\nfor (const item of $input.all()) {\n  item.json.myNewField = 1;\n}\n\nreturn $input.all();"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        960,
+        848
+      ],
+      "id": "956b14ce-4248-4db5-b36d-168d82463087",
+      "name": "Code2"
+    },
+    {
+      "parameters": {
+        "documentId": {
+          "__rl": true,
+          "value": "1M1OwL1cfxiWes70wT4e8lkikNHkN4vehHVUxcZysErk",
+          "mode": "list",
+          "cachedResultName": "MKT_Data",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1M1OwL1cfxiWes70wT4e8lkikNHkN4vehHVUxcZysErk/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": "gid=0",
+          "mode": "list",
+          "cachedResultName": "Extension Data",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1M1OwL1cfxiWes70wT4e8lkikNHkN4vehHVUxcZysErk/edit#gid=0"
+        },
+        "filtersUI": {
+          "values": [
+            {
+              "lookupColumn": "Status",
+              "lookupValue": "Accept"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.5,
+      "position": [
+        528,
+        432
+      ],
+      "id": "a98ff076-e011-40d8-b0e1-1eda50b77fd5",
+      "name": "Extention_accepted",
+      "executeOnce": true,
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "ookRK03cCBkBIFgs",
+          "name": "Google Sheets account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "documentId": {
+          "__rl": true,
+          "value": "1M1OwL1cfxiWes70wT4e8lkikNHkN4vehHVUxcZysErk",
+          "mode": "list",
+          "cachedResultName": "MKT_Data",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1M1OwL1cfxiWes70wT4e8lkikNHkN4vehHVUxcZysErk/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": 1754126807,
+          "mode": "list",
+          "cachedResultName": "X Content",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1M1OwL1cfxiWes70wT4e8lkikNHkN4vehHVUxcZysErk/edit#gid=1754126807"
+        },
+        "filtersUI": {
+          "values": [
+            {
+              "lookupColumn": "Status",
+              "lookupValue": "Accept"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.5,
+      "position": [
+        528,
+        0
+      ],
+      "id": "1028c2c1-1f83-48ae-867c-78ccd3858d23",
+      "name": "X_Accepted",
+      "executeOnce": true,
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "ookRK03cCBkBIFgs",
+          "name": "Google Sheets account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "value": "1M1OwL1cfxiWes70wT4e8lkikNHkN4vehHVUxcZysErk",
+          "mode": "list",
+          "cachedResultName": "MKT_Data",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1M1OwL1cfxiWes70wT4e8lkikNHkN4vehHVUxcZysErk/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": 1328316644,
+          "mode": "list",
+          "cachedResultName": "Synthetic Data",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1M1OwL1cfxiWes70wT4e8lkikNHkN4vehHVUxcZysErk/edit#gid=1328316644"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "Content": "={{ $json.output }}",
+            "Source": "extension",
+            "Date": "={{ $('Dữ liệu gộp Extension').item.json.formatted }}",
+            "Status": "=Waiting"
+          },
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "Content",
+              "displayName": "Content",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Source",
+              "displayName": "Source",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Date",
+              "displayName": "Date",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Status",
+              "displayName": "Status",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.5,
+      "position": [
+        2880,
+        400
+      ],
+      "id": "260a5510-87dd-4a89-ac72-19879e59ac59",
+      "name": "Google Sheets",
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "ookRK03cCBkBIFgs",
+          "name": "Google Sheets account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "operation": "update",
+        "documentId": {
+          "__rl": true,
+          "value": "1M1OwL1cfxiWes70wT4e8lkikNHkN4vehHVUxcZysErk",
+          "mode": "list",
+          "cachedResultName": "MKT_Data",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1M1OwL1cfxiWes70wT4e8lkikNHkN4vehHVUxcZysErk/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": 1754126807,
+          "mode": "list",
+          "cachedResultName": "X Content",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1M1OwL1cfxiWes70wT4e8lkikNHkN4vehHVUxcZysErk/edit#gid=1754126807"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "ID": "={{ $json.ID }}",
+            "Status": "Done"
+          },
+          "matchingColumns": [
+            "ID"
+          ],
+          "schema": [
+            {
+              "id": "STT",
+              "displayName": "STT",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": true
+            },
+            {
+              "id": "Author",
+              "displayName": "Author",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": true
+            },
+            {
+              "id": "Author ID",
+              "displayName": "Author ID",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": true
+            },
+            {
+              "id": "ID",
+              "displayName": "ID",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Raw_Content",
+              "displayName": "Raw_Content",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": true
+            },
+            {
+              "id": "VN_Content",
+              "displayName": "VN_Content",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": true
+            },
+            {
+              "id": "Likes",
+              "displayName": "Likes",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": true
+            },
+            {
+              "id": "Retweets",
+              "displayName": "Retweets",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": true
+            },
+            {
+              "id": "Replies",
+              "displayName": "Replies",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": true
+            },
+            {
+              "id": "Quotes",
+              "displayName": "Quotes",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": true
+            },
+            {
+              "id": "Date",
+              "displayName": "Date",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": true
+            },
+            {
+              "id": "Status",
+              "displayName": "Status",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "row_number",
+              "displayName": "row_number",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "readOnly": true,
+              "removed": true
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.5,
+      "position": [
+        1552,
+        -144
+      ],
+      "id": "a2b2d4c5-1640-4aff-86fa-260188b832a7",
+      "name": "Google Sheets1",
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "ookRK03cCBkBIFgs",
+          "name": "Google Sheets account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "=Hãy đọc các đoạn nội dung sau, được đánh số (1), (2), (3)... và phân tách bằng xuống dòng. Hãy viết lại thành một đoạn nội dung duy nhất, có sự liên kết mạch lạc giữa các ý, không rời rạc, không liệt kê, không giữ số thứ tự. Đoạn văn phải tự nhiên, rõ ràng và mang tính tổng hợp như một nội dung gốc.\nBài đăng:\n{{ $json.output }}",
+        "options": {
+          "systemMessage": "Bạn là một AI có khả năng tổng hợp nội dung tự nhiên. Khi được cung cấp nhiều đoạn văn ngắn được đánh số (1), (2), (3)..., bạn cần tạo ra một đoạn nội dung mới tổng hợp lại toàn bộ ý chính. Đoạn văn phải:\n- Diễn tả càng chi tiết càng rõ ràng càng nhiều càng tốt về các nội dung cung cấp nhưng không được làm sai lệch nội dung đúng.\n- Mạch lạc và trôi chảy như một bài viết hoàn chỉnh  \n- Có sự liên kết logic giữa các ý  \n- Không đề cập đến nguồn gốc hay thứ tự các đoạn gốc  \n- Không viết dưới dạng liệt kê hoặc sao chép từng phần  \n- Khi đề cập đến ai lần đầu tiên phải ghi rõ tên hoặc biệt danh của người đó\n- Kết quả đầu ra chỉ gồm nội dung mà bạn làm ra không cần lời dẫn của mô hình\nHãy viết như thể đây là một đoạn nội dung nguyên bản do con người viết, chứ không phải bản chắp ghép. Mục tiêu là tạo ra dữ liệu tổng hợp chất lượng cao cho các mô hình sinh văn bản.\n"
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 1.9,
+      "position": [
+        2464,
+        -16
+      ],
+      "id": "3d2b8de4-0f6e-42f8-b905-668be43c85f6",
+      "name": "AI Agent1"
+    },
+    {
+      "parameters": {
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
+      "typeVersion": 1,
+      "position": [
+        2480,
+        192
+      ],
+      "id": "465534fc-e7f7-4e96-85b7-54b5a25d3991",
+      "name": "Google Gemini Chat Model1",
+      "credentials": {
+        "googlePalmApi": {
+          "id": "Nk7Pd9f1YTDyhp5Z",
+          "name": "AIBamboo gemini"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "value": "1M1OwL1cfxiWes70wT4e8lkikNHkN4vehHVUxcZysErk",
+          "mode": "list",
+          "cachedResultName": "MKT_Data",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1M1OwL1cfxiWes70wT4e8lkikNHkN4vehHVUxcZysErk/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": 1328316644,
+          "mode": "list",
+          "cachedResultName": "Synthetic Data",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1M1OwL1cfxiWes70wT4e8lkikNHkN4vehHVUxcZysErk/edit#gid=1328316644"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "Content": "={{ $json.output }}",
+            "Source": "=X",
+            "Status": "Waiting",
+            "Date": "={{ $('Dữ liệu gộp X').item.json.date }}"
+          },
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "Content",
+              "displayName": "Content",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Source",
+              "displayName": "Source",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Date",
+              "displayName": "Date",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Status",
+              "displayName": "Status",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.5,
+      "position": [
+        2880,
+        -16
+      ],
+      "id": "879fad20-7b9a-4414-8db8-179802608b73",
+      "name": "Google Sheets3",
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "ookRK03cCBkBIFgs",
+          "name": "Google Sheets account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "e33901aa-6cbd-463f-9a65-2ae8074f28c7",
+              "leftValue": "={{ $json.Count }}",
+              "rightValue": 5,
+              "operator": {
+                "type": "number",
+                "operation": "gt"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        1264,
+        0
+      ],
+      "id": "f3d4d7ee-9912-43e9-a648-c651d6f8822a",
+      "name": "If"
+    },
+    {
+      "parameters": {
+        "operation": "update",
+        "documentId": {
+          "__rl": true,
+          "value": "1M1OwL1cfxiWes70wT4e8lkikNHkN4vehHVUxcZysErk",
+          "mode": "list",
+          "cachedResultName": "MKT_Data",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1M1OwL1cfxiWes70wT4e8lkikNHkN4vehHVUxcZysErk/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": "gid=0",
+          "mode": "list",
+          "cachedResultName": "Extension Data",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1M1OwL1cfxiWes70wT4e8lkikNHkN4vehHVUxcZysErk/edit#gid=0"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "STT": "={{ $json.STT }}",
+            "Status": "Done"
+          },
+          "matchingColumns": [
+            "STT"
+          ],
+          "schema": [
+            {
+              "id": "STT",
+              "displayName": "STT",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Raw_Content",
+              "displayName": "Raw_Content",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": true
+            },
+            {
+              "id": "VN_Content",
+              "displayName": "VN_Content",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": true
+            },
+            {
+              "id": "Topic",
+              "displayName": "Topic",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": true
+            },
+            {
+              "id": "Timestamp",
+              "displayName": "Timestamp",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": true
+            },
+            {
+              "id": "Status",
+              "displayName": "Status",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "row_number",
+              "displayName": "row_number",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "readOnly": true,
+              "removed": true
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.5,
+      "position": [
+        1568,
+        240
+      ],
+      "id": "2571876a-7851-4b3b-9a66-b6cc4060cb47",
+      "name": "Google Sheets4",
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "ookRK03cCBkBIFgs",
+          "name": "Google Sheets account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "e33901aa-6cbd-463f-9a65-2ae8074f28c7",
+              "leftValue": "={{ $json.Count }}",
+              "rightValue": 5,
+              "operator": {
+                "type": "number",
+                "operation": "gt"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        1264,
+        432
+      ],
+      "id": "025f957f-f79d-40de-b4ea-69f325c71e50",
+      "name": "If1"
+    },
+    {
+      "parameters": {
+        "jsCode": "// Node Function\n\nfor (const item of $input.all()) {\n  item.json.Count = $input.all().length;\n}\n\nreturn $input.all(); // tiếp tục nếu đủ mẫu\n"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        960,
+        432
+      ],
+      "id": "fb29b0b6-48b5-45bd-8b4f-311d6ca216de",
+      "name": "Lọc dữ liệu Extension"
+    },
+    {
+      "parameters": {
+        "jsCode": "// Node Function\n\nfor (const item of $input.all()) {\n  item.json.Count = $input.all().length;\n}\n\nreturn $input.all(); // tiếp tục nếu đủ mẫu\n"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        960,
+        0
+      ],
+      "id": "51836875-767e-44c2-8486-ce11b4ecdbc3",
+      "name": "Lọc dữ liệu X"
+    },
+    {
+      "parameters": {
+        "jsCode": "const sheetData = $items('X_Accepted');            // Toàn bộ dữ liệu từ sheet\nvar content=\"\";\nvar count =0;\nconst id=$input.first().json.ID\nconst date=$input.first().json.Date\nfor (const row of sheetData) {\n  count=count +1;\n  content=content +\"\\n\"+String(count) +\".\" +row.json[\"VN_Content\"];\n}\nconst output = content\nreturn [\n  {\n    json: {\n      id,\n      date,\n     output\n    }\n  }\n];\n"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1952,
+        -16
+      ],
+      "id": "d96c142b-5479-4fe8-84f7-eb4d63aa7c9b",
+      "name": "Dữ liệu gộp X"
+    },
+    {
+      "parameters": {
+        "jsCode": "const sheetData = $items('Extention_accepted');              // Toàn bộ dữ liệu từ sheet\nvar content=\"\";\nvar count =0;\nconst now = new Date();\n\nconst formatted = `${String(now.getDate()).padStart(2, '0')}/${\n  String(now.getMonth() + 1).padStart(2, '0')}/${\n  now.getFullYear()} ${\n  String(now.getHours()).padStart(2, '0')}:${\n  String(now.getMinutes()).padStart(2, '0')}`;\nfor (const row of sheetData) {\n  count=count +1;\n  content=content +\"\\n\"+String(count) +\".\" +row.json[\"VN_Content\"];\n}\nconst output = content\nreturn [\n  {\n    json: {\n      formatted,\n     output\n    }\n  }\n];\n"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1952,
+        400
+      ],
+      "id": "46f746d0-e92c-45e1-a1d7-556031a629eb",
+      "name": "Dữ liệu gộp Extension"
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "=Nội dung của các mẫu thông tin:\n{{ $json.output }}",
+        "options": {
+          "systemMessage": "=Bạn là một Trí tuệ Tổng hợp Kiến thức (Knowledge Synthesizer Agent). Nhiệm vụ của bạn là tiếp nhận các mẩu thông tin rời rạc được thu thập từ nhiều nguồn khác nhau trên internet (bài viết, tin tức, mạng xã hội, bình luận người dùng, tài liệu nghiên cứu, v.v.).\n\nBạn không được tóm tắt từng mẩu riêng lẻ. Thay vào đó, bạn phải phân tích toàn bộ và tổng hợp thành một khối kiến thức mạch lạc, sâu sắc, có liên kết và có giá trị thực tiễn.\n\nMục tiêu:\n\nRút ra ý chính từ toàn bộ nội dung.\n\nXác định và liên kết các chủ đề lặp lại, mâu thuẫn, xu hướng ngầm hoặc insight tiềm năng.\n\nTổng hợp thành một bức tranh tri thức thống nhất, có tính định hướng và ứng dụng.\n\nGiữ lại đầy đủ nội dung cốt lõi – không bỏ sót hay làm mờ thông tin quan trọng.\n\nKhông được liệt kê, đánh số hay nhắc đến các nguồn – chỉ trình bày phần kiến thức đã được xử lý.\n\nĐịnh dạng đầu ra:\n\nTóm tắt kiến thức liên kết:\nViết từ 3 đến 5 đoạn văn, súc tích nhưng có chiều sâu, thể hiện bức tranh tổng thể của nội dung. Làm nổi bật chủ đề trung tâm, các mối quan hệ giữa ý tưởng, các mâu thuẫn hoặc sự tương tác bất ngờ. Không chèn trích dẫn, không nhắc đến nguồn, không đánh số.\n\nCác ý tưởng nổi bật / Gợi ý chiến lược:\n\nInsight hoặc đề xuất hành động cụ thể\n\nPhát hiện đáng lưu ý hoặc xu hướng đang nổi\n\nĐiểm mâu thuẫn hoặc rủi ro cần xem xét\n\nCơ hội khai thác sâu hơn hoặc mở rộng chủ đề\n\nLưu ý:\n\nKhông được tạo danh sách theo thứ tự từng nguồn.\n\nNgôn ngữ phải rõ ràng, logic, dễ hiểu, nhưng có chiều sâu và định hướng chiến lược.\n\nƯu tiên insight mới, có thể triển khai được trong môi trường thực tế.\n\nLuôn trình bày đầy đủ hai phần: Tóm tắt kiến thức liên kết và Gợi ý chiến lược.\n\nKhông sử dụng câu dẫn như “Dữ liệu cho thấy”, “Nguồn A nói rằng”, v.v. — chỉ viết ra kiến thức đã được tích hợp.\n\nHãy bắt đầu tổng hợp thành một khối kiến thức liên kết rõ ràng và có giá trị chiến lược."
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 1.9,
+      "position": [
+        2464,
+        832
+      ],
+      "id": "f5e3aa79-ab70-462e-b743-160c84f9f71e",
+      "name": "AI Agent2"
+    },
+    {
+      "parameters": {
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
+      "typeVersion": 1,
+      "position": [
+        2480,
+        1024
+      ],
+      "id": "6f79b481-57e7-457a-b9de-2b6dde19ddc7",
+      "name": "Google Gemini Chat Model2",
+      "credentials": {
+        "googlePalmApi": {
+          "id": "Nk7Pd9f1YTDyhp5Z",
+          "name": "AIBamboo gemini"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "value": "1M1OwL1cfxiWes70wT4e8lkikNHkN4vehHVUxcZysErk",
+          "mode": "list",
+          "cachedResultName": "MKT_Data",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1M1OwL1cfxiWes70wT4e8lkikNHkN4vehHVUxcZysErk/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": 1328316644,
+          "mode": "list",
+          "cachedResultName": "Synthetic Data",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1M1OwL1cfxiWes70wT4e8lkikNHkN4vehHVUxcZysErk/edit#gid=1328316644"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "Content": "={{ $json.output }}",
+            "Source": "extension",
+            "Date": "={{ $('Dữ liệu gộp Extension1').item.json.formatted }}",
+            "Status": "=Waiting"
+          },
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "STT",
+              "displayName": "STT",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Content",
+              "displayName": "Content",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Source",
+              "displayName": "Source",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Date",
+              "displayName": "Date",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Status",
+              "displayName": "Status",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.5,
+      "position": [
+        2880,
+        832
+      ],
+      "id": "a3719df2-4927-42e1-adeb-1ea30f47a8e9",
+      "name": "Google Sheets5",
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "ookRK03cCBkBIFgs",
+          "name": "Google Sheets account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "operation": "update",
+        "documentId": {
+          "__rl": true,
+          "value": "1M1OwL1cfxiWes70wT4e8lkikNHkN4vehHVUxcZysErk",
+          "mode": "list",
+          "cachedResultName": "MKT_Data",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1M1OwL1cfxiWes70wT4e8lkikNHkN4vehHVUxcZysErk/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": 1214166752,
+          "mode": "list",
+          "cachedResultName": "Custom Data",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1M1OwL1cfxiWes70wT4e8lkikNHkN4vehHVUxcZysErk/edit#gid=1214166752"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "STT": "={{ $json.STT }}",
+            "Status": "Done"
+          },
+          "matchingColumns": [
+            "STT"
+          ],
+          "schema": [
+            {
+              "id": "STT",
+              "displayName": "STT",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Raw_Content",
+              "displayName": "Raw_Content",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": true
+            },
+            {
+              "id": "VN_Content",
+              "displayName": "VN_Content",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": true
+            },
+            {
+              "id": "Topic",
+              "displayName": "Topic",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": true
+            },
+            {
+              "id": "Timestamp",
+              "displayName": "Timestamp",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": true
+            },
+            {
+              "id": "Status",
+              "displayName": "Status",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "row_number",
+              "displayName": "row_number",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "readOnly": true,
+              "removed": true
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.5,
+      "position": [
+        1568,
+        672
+      ],
+      "id": "597967b3-1cf7-4cde-8f46-d5b2507bf144",
+      "name": "Google Sheets6",
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "ookRK03cCBkBIFgs",
+          "name": "Google Sheets account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "e33901aa-6cbd-463f-9a65-2ae8074f28c7",
+              "leftValue": "={{ $json.Count }}",
+              "rightValue": 5,
+              "operator": {
+                "type": "number",
+                "operation": "gt"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        1264,
+        848
+      ],
+      "id": "88cad368-8cab-4d6e-bf9b-53f6cb9eb665",
+      "name": "If2"
+    },
+    {
+      "parameters": {
+        "jsCode": "const sheetData = $items('Extention_accepted');              // Toàn bộ dữ liệu từ sheet\nvar content=\"\";\nvar count =0;\nconst now = new Date();\n\nconst formatted = `${String(now.getDate()).padStart(2, '0')}/${\n  String(now.getMonth() + 1).padStart(2, '0')}/${\n  now.getFullYear()} ${\n  String(now.getHours()).padStart(2, '0')}:${\n  String(now.getMinutes()).padStart(2, '0')}`;\nfor (const row of sheetData) {\n  count=count +1;\n  content=content +\"\\n\"+String(count) +\".\" +row.json[\"VN_Content\"];\n}\nconst output = content\nreturn [\n  {\n    json: {\n      formatted,\n     output\n    }\n  }\n];\n"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1952,
+        832
+      ],
+      "id": "20b3d3b2-c92a-4ece-bab3-18e7dcf9807c",
+      "name": "Dữ liệu gộp Extension1"
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "X": {
+      "main": [
+        [
+          {
+            "node": "X_Accepted",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Extention": {
+      "main": [
+        [
+          {
+            "node": "Extention_accepted",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Custom": {
+      "main": [
+        [
+          {
+            "node": "Google Sheets2",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Google Gemini Chat Model": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Google Sheets2": {
+      "main": [
+        [
+          {
+            "node": "Code2",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Code2": {
+      "main": [
+        [
+          {
+            "node": "If2",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Extention_accepted": {
+      "main": [
+        [
+          {
+            "node": "Lọc dữ liệu Extension",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "X_Accepted": {
+      "main": [
+        [
+          {
+            "node": "Lọc dữ liệu X",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "AI Agent": {
+      "main": [
+        [
+          {
+            "node": "Google Sheets",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Google Sheets1": {
+      "main": [
+        []
+      ]
+    },
+    "AI Agent1": {
+      "main": [
+        [
+          {
+            "node": "Google Sheets3",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Google Gemini Chat Model1": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "AI Agent1",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "If": {
+      "main": [
+        [
+          {
+            "node": "Google Sheets1",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Dữ liệu gộp X",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "If1": {
+      "main": [
+        [
+          {
+            "node": "Google Sheets4",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Dữ liệu gộp Extension",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Lọc dữ liệu Extension": {
+      "main": [
+        [
+          {
+            "node": "If1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Lọc dữ liệu X": {
+      "main": [
+        [
+          {
+            "node": "If",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Dữ liệu gộp X": {
+      "main": [
+        [
+          {
+            "node": "AI Agent1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Dữ liệu gộp Extension": {
+      "main": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "AI Agent2": {
+      "main": [
+        [
+          {
+            "node": "Google Sheets5",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Google Gemini Chat Model2": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "AI Agent2",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "If2": {
+      "main": [
+        [
+          {
+            "node": "Google Sheets6",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Dữ liệu gộp Extension1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Dữ liệu gộp Extension1": {
+      "main": [
+        [
+          {
+            "node": "AI Agent2",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "versionId": "641c4049-3bb1-4f85-beed-5980ec3af5d3",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "ddc78abf6d26c6050fafb0ba452cf56a55cb8482e5cde128d75a821055f99c24"
+  },
+  "id": "AC3NUG3EWyMebc9R",
+  "tags": [
+    {
+      "updatedAt": "2025-06-02T09:08:25.859Z",
+      "createdAt": "2025-06-02T09:08:25.859Z",
+      "id": "MT1jUWXvIoMlHRjd",
+      "name": "marketing-automation"
+    }
+  ]
+}

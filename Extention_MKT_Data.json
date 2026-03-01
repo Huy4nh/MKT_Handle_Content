@@ -1,0 +1,453 @@
+{
+  "name": "Extention_MKT_Data",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "dea8d22a-1cc9-474f-b4ac-c2bfa1523b56",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        0,
+        0
+      ],
+      "id": "26744917-859e-4c90-906a-9b437b79edd6",
+      "name": "Webhook",
+      "webhookId": "dea8d22a-1cc9-474f-b4ac-c2bfa1523b56"
+    },
+    {
+      "parameters": {
+        "options": {}
+      },
+      "type": "n8n-nodes-base.dateTime",
+      "typeVersion": 2,
+      "position": [
+        224,
+        0
+      ],
+      "id": "57844ed4-2304-407b-b662-e934774fe758",
+      "name": "Date & Time"
+    },
+    {
+      "parameters": {
+        "operation": "formatDate",
+        "date": "={{ $json.currentDate }}",
+        "format": "custom",
+        "customFormat": "dd/MM/yyyy HH:mm",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.dateTime",
+      "typeVersion": 2,
+      "position": [
+        432,
+        0
+      ],
+      "id": "e582d757-6b50-494c-b8d9-4c09fb11a5cb",
+      "name": "Date & Time1"
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "=You are a professional multilingual assistant. Your task is to detect the language of the input text. If the input text is not in Vietnamese, translate it clearly and naturally into Vietnamese while preserving the original meaning. If the input text is already in Vietnamese, return it unchanged.\n\nInput text:\n\"{{ $('Webhook').item.json.body.test }}\"\n\nOutput text (in Vietnamese):\n",
+        "hasOutputParser": true,
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 1.9,
+      "position": [
+        672,
+        0
+      ],
+      "id": "27c8a3d1-1cd3-4125-aa8e-69c2c7b55bd1",
+      "name": "AI Agent"
+    },
+    {
+      "parameters": {
+        "modelName": "models/gemini-2.0-flash-thinking-exp",
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
+      "typeVersion": 1,
+      "position": [
+        640,
+        208
+      ],
+      "id": "1bbee0c9-a28c-4e49-9070-75e5979643fb",
+      "name": "Google Gemini Chat Model",
+      "credentials": {
+        "googlePalmApi": {
+          "id": "Nk7Pd9f1YTDyhp5Z",
+          "name": "AIBamboo gemini"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "value": "1M1OwL1cfxiWes70wT4e8lkikNHkN4vehHVUxcZysErk",
+          "mode": "list",
+          "cachedResultName": "MKT_Data",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1M1OwL1cfxiWes70wT4e8lkikNHkN4vehHVUxcZysErk/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": "gid=0",
+          "mode": "list",
+          "cachedResultName": "Extension Data",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1M1OwL1cfxiWes70wT4e8lkikNHkN4vehHVUxcZysErk/edit#gid=0"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "Timestamp": "={{ $json.date }}",
+            "STT": "={{ $json.stt }}",
+            "Raw_Content": "={{ $json.raw_input }}",
+            "VN_Content": "={{ $json.vn_input }}",
+            "Topic": "={{ $json.topic }}",
+            "Status": "Waiting"
+          },
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "STT",
+              "displayName": "STT",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Raw_Content",
+              "displayName": "Raw_Content",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "VN_Content",
+              "displayName": "VN_Content",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Topic",
+              "displayName": "Topic",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Timestamp",
+              "displayName": "Timestamp",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Status",
+              "displayName": "Status",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.5,
+      "position": [
+        2144,
+        16
+      ],
+      "id": "4f697603-54bf-4a06-be00-4300aaf8472d",
+      "name": "Google Sheets1",
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "ookRK03cCBkBIFgs",
+          "name": "Google Sheets account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "={{ $json.output }}",
+        "options": {
+          "systemMessage": "- Dựa trên nội dung của đầu vào hãy trích xuất thông tin nội dung và đặt cho tôi một tên topic ngắn gọn cho toàn bộ nội dung.\n- Chỉ trả lại cho tôi tên topic mà bạn trích xuất ra được không cần giải thích."
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 1.9,
+      "position": [
+        1024,
+        0
+      ],
+      "id": "875e7fed-72cc-4412-9ba3-8750a16b3c1e",
+      "name": "AI Agent1"
+    },
+    {
+      "parameters": {
+        "modelName": "models/gemini-2.0-flash-thinking-exp-1219",
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
+      "typeVersion": 1,
+      "position": [
+        1024,
+        160
+      ],
+      "id": "551f9baa-77c6-431d-8ff9-73eb8dc81234",
+      "name": "Google Gemini Chat Model1",
+      "credentials": {
+        "googlePalmApi": {
+          "id": "Nk7Pd9f1YTDyhp5Z",
+          "name": "AIBamboo gemini"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "fd1821bc-3e0b-47ed-8484-eab9c740e19b",
+              "leftValue": "={{ $json.found }}",
+              "rightValue": "",
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        1872,
+        0
+      ],
+      "id": "1183d23b-52c9-476d-ab7b-6ed9551cbc04",
+      "name": "If"
+    },
+    {
+      "parameters": {
+        "documentId": {
+          "__rl": true,
+          "value": "1M1OwL1cfxiWes70wT4e8lkikNHkN4vehHVUxcZysErk",
+          "mode": "list",
+          "cachedResultName": "MKT_Data",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1M1OwL1cfxiWes70wT4e8lkikNHkN4vehHVUxcZysErk/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": "gid=0",
+          "mode": "list",
+          "cachedResultName": "Extension Data",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1M1OwL1cfxiWes70wT4e8lkikNHkN4vehHVUxcZysErk/edit#gid=0"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.5,
+      "position": [
+        1392,
+        0
+      ],
+      "id": "321afa90-3583-4809-a713-555dfbebce5e",
+      "name": "Google Sheets2",
+      "alwaysOutputData": true,
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "ookRK03cCBkBIFgs",
+          "name": "Google Sheets account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsCode": "const inputText = $('Webhook').first().json.body.test;  // Lấy chuỗi cần kiểm tra\nconst sheetData = $items('Google Sheets2');            // Toàn bộ dữ liệu từ sheet\nconst raw_input=$('Webhook').first().json.body.test;\nconst vn_input=$('AI Agent').first().json.output;\nconst topic = $('AI Agent1').first().json.output;\nconst date = $('Date & Time1').first().json.formattedDate;\nvar count =0 ;\nlet found = false;\n\nfor (const row of sheetData) {\n  count=count +1;\n  if (row.json['Raw_Content'] === inputText) {\n    found = true;\n    break;\n  }\n}\nconst stt = count;\nreturn [\n  {\n    json: {\n      found,\n      inputText,\n      raw_input,\n      vn_input,\n      date,\n      topic,\n      stt,\n    }\n  }\n];\n"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1600,
+        0
+      ],
+      "id": "5e5e4153-ee31-46ed-8d56-69855dff7ff5",
+      "name": "Code"
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Webhook": {
+      "main": [
+        [
+          {
+            "node": "Date & Time",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Date & Time": {
+      "main": [
+        [
+          {
+            "node": "Date & Time1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Date & Time1": {
+      "main": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Google Gemini Chat Model": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "AI Agent": {
+      "main": [
+        [
+          {
+            "node": "AI Agent1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "AI Agent1": {
+      "main": [
+        [
+          {
+            "node": "Google Sheets2",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Google Gemini Chat Model1": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "AI Agent1",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "If": {
+      "main": [
+        [],
+        [
+          {
+            "node": "Google Sheets1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Google Sheets2": {
+      "main": [
+        [
+          {
+            "node": "Code",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Code": {
+      "main": [
+        [
+          {
+            "node": "If",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "versionId": "9790dc07-6333-45b6-bd51-10d530553158",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "ddc78abf6d26c6050fafb0ba452cf56a55cb8482e5cde128d75a821055f99c24"
+  },
+  "id": "dxeAB2w9y2tYHqaE",
+  "tags": [
+    {
+      "updatedAt": "2025-06-02T09:08:26.130Z",
+      "createdAt": "2025-06-02T09:08:26.130Z",
+      "id": "pUwOHoZmWt1W7Q0s",
+      "name": "content"
+    },
+    {
+      "updatedAt": "2025-06-02T09:08:25.859Z",
+      "createdAt": "2025-06-02T09:08:25.859Z",
+      "id": "MT1jUWXvIoMlHRjd",
+      "name": "marketing-automation"
+    }
+  ]
+}
